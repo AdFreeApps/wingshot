@@ -28,6 +28,10 @@ Android 8.0 以上、64ビット（arm64）の端末向けです。横向きで�
 
 ジャイロと加速度のセンサーを狙いのために使います。値は端末の中で使うだけで、外へ送りません。広告、位置情報、カメラ、マイク、連絡先は使いません。
 
+## ご意見
+
+不具合や要望は [Issues](https://github.com/AdFreeApps/wingshot/issues) へどうぞ。
+
 ---
 
 # WingShot (English)
@@ -52,3 +56,5 @@ Skeet shooting you aim by swinging your phone. Free, no ads. For Android.
 Android 8.0 or later, 64-bit (arm64). Play in landscape.
 
 The source code is not published.
+
+Feedback and bug reports: [Issues](https://github.com/AdFreeApps/wingshot/issues).
