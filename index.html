@@ -23,6 +23,10 @@
   ul, ol { padding-left: 1.3em; }
   footer { margin-top: 48px; font-size: .85rem; color: #6a7580; }
   a { color: #0b62c4; }
+  .shots { display: grid; gap: 16px; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.15); display: block; }
+  .shots figcaption { font-size: .9rem; color: #5a6570; margin-top: 6px; }
 </style>
 </head>
 <body>
@@ -37,6 +41,13 @@
 
   <a class="dl" href="https://github.com/AdFreeApps/wingshot/releases/latest">Android 版をダウンロード（APK）</a>
   <div class="small">Android 8.0 以上・64ビット（arm64）。横向きで遊びます。</div>
+
+  <h2>画面</h2>
+  <div class="shots">
+    <figure><img src="shot1_aim.jpg" alt="プール（左のハウス）から出たクレーの軌道に照準を合わせているところ" loading="lazy"><figcaption>クレーの軌道を追って狙う。撃った後はリードとフォロースルーを表示</figcaption></figure>
+    <figure><img src="shot2_double.jpg" alt="ダブルスで2枚のクレーが交差して飛んでいるところ" loading="lazy"><figcaption>ダブルス。2枚の軌道が交差する</figcaption></figure>
+    <figure><img src="shot3_house.jpg" alt="マーク（右のハウス）から出るクレーの軌道と、下のスコア表" loading="lazy"><figcaption>射台ごとのスコア表（P＝プール、M＝マーク、D＝ダブルス）</figcaption></figure>
+  </div>
 
   <h2>特徴</h2>
   <ul>
