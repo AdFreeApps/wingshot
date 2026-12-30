@@ -10,6 +10,10 @@
   <link rel="canonical" href="https://adfreeapps.github.io/wingshot/web/">
   <link rel="icon" href="../img/icon.png">
   <link rel="apple-touch-icon" href="../img/icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="WingShot">
   <style>
     html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden;
                  touch-action: none; -webkit-user-select: none; user-select: none; }
@@ -31,6 +35,7 @@
 <body>
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="gate">
+    <img src="../img/icon.png" alt="" style="width:88px;height:88px;border-radius:20px;margin-bottom:10px">
     <h1>WingShot</h1>
     <div>スマホを横にして構えてください<br>Hold the phone sideways</div>
     <div id="bar"><div id="fill"></div></div>

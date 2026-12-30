@@ -1,0 +1,14 @@
+{
+  "name": "WingShot",
+  "short_name": "WingShot",
+  "description": "Clay shooting you aim by swinging your phone",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#16191c",
+  "theme_color": "#16191c",
+  "icons": [
+    { "src": "../img/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
