@@ -1,8 +1,10 @@
-<img src="icon.png" width="128" alt="WingShot">
+<img src="img/icon.png" width="128" alt="WingShot">
 
 # WingShot
 
-スマホを銃のように振って撃つ、ジャイロ操作のクレー射撃（スキート）です。無料・広告なし。Android 用。
+スマホを銃のように振って撃つ、ジャイロ操作のクレー射撃（スキート・トラップ）です。無料・広告なし。
+
+**ブラウザで遊べます：https://adfreeapps.github.io/wingshot/** （iPhone・Android）。下の APK は更新を止めた Android アプリ版です。
 
 - ジャイロ操作：画面をなぞらず、体ごと振ってクレーを追います
 - 銃の重さ：銃の慣性を物理で再現。振り始めの重さと、振り抜いた後の流れ
@@ -36,7 +38,9 @@ Android 8.0 以上、64ビット（arm64）の端末向けです。横向きで�
 
 # WingShot (English)
 
-Skeet shooting you aim by swinging your phone. Free, no ads. For Android.
+Skeet and trap you aim by swinging your phone. Free, no ads.
+
+**Play in your browser: https://adfreeapps.github.io/wingshot/** (iPhone and Android). The APK below is the Android app, which is not being updated for now.
 
 - Gyro aiming: you do not swipe; you swing your body and follow the clay
 - Gun weight: the gun's inertia is simulated

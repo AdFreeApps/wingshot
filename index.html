@@ -3,93 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WingShot - スマホを振って撃つクレー射撃（スキート）</title>
-<meta name="description" content="WingShot はスマホのジャイロで狙うクレー射撃（スキート）のシミュレーター。体ごと振ってクレーを追う。無料・広告なし・Android。Skeet shooting you aim by swinging your phone. Free, no ads.">
+<title>WingShot - スマホを振って撃つクレー射撃 / Clay shooting you aim by swinging your phone</title>
+<meta name="title-ja" content="WingShot - スマホを振って撃つクレー射撃（スキート・トラップ）">
+<meta name="title-en" content="WingShot - Skeet and trap you aim by swinging your phone">
+<meta name="description" content="WingShot はスマホを銃のように振って撃つクレー射撃（スキート・トラップ）のシミュレーター。iPhone と Android のブラウザで遊べます。無料・広告なし。Skeet and trap shooting you aim by swinging your phone. Plays in the browser on iPhone and Android. Free, no ads.">
+<link rel="canonical" href="https://adfreeapps.github.io/wingshot/">
 <meta property="og:title" content="WingShot">
-<meta property="og:description" content="スマホを振って撃つ、ジャイロ操作のクレー射撃（スキート）。無料・広告なし。">
-<meta property="og:image" content="https://adfreeapps.github.io/wingshot/icon.png">
-<link rel="icon" href="icon.png">
-<link rel="alternate" hreflang="ja" href="https://adfreeapps.github.io/wingshot/">
-<link rel="alternate" hreflang="en" href="https://adfreeapps.github.io/wingshot/en/">
-<style>
-  body { margin: 0; font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; color: #1c2228; background: #f6f8fa; line-height: 1.7; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  header { display: flex; align-items: center; gap: 20px; }
-  header img { width: 112px; height: 112px; border-radius: 22px; box-shadow: 0 2px 10px rgba(0,0,0,.15); background: #fff; }
-  h1 { margin: 0; font-size: 2.2rem; }
-  .lead { margin: 4px 0 0; color: #4a5560; }
-  .dl { display: inline-block; margin: 28px 0 8px; padding: 14px 28px; background: #e8741e; color: #fff; text-decoration: none; border-radius: 10px; font-weight: bold; font-size: 1.1rem; }
-  .dl:hover { background: #cf6315; }
-  .small { font-size: .9rem; color: #5a6570; }
-  h2 { margin-top: 40px; font-size: 1.3rem; border-bottom: 1px solid #d8dee4; padding-bottom: 4px; }
-  ul, ol { padding-left: 1.3em; }
-  .lang { text-align: right; font-size: .9rem; margin: 0 0 12px; }
-  footer { margin-top: 48px; font-size: .85rem; color: #6a7580; }
-  a { color: #0b62c4; }
-  .shots { display: grid; gap: 16px; }
-  .shots figure { margin: 0; }
-  .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.15); display: block; }
-  .shots figcaption { font-size: .9rem; color: #5a6570; margin-top: 6px; }
-</style>
+<meta property="og:description" content="スマホを振って撃つクレー射撃。ブラウザで遊べます。無料・広告なし。 / Skeet and trap you aim by swinging your phone. Free, no ads.">
+<meta property="og:image" content="https://adfreeapps.github.io/wingshot/img/icon.png">
+<meta property="og:url" content="https://adfreeapps.github.io/wingshot/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"WingShot","url":"https://adfreeapps.github.io/wingshot/","image":"https://adfreeapps.github.io/wingshot/img/icon.png","description":"Skeet and trap shooting you aim by swinging your phone. Plays in the browser. Free, no ads.","genre":["Sports","Simulation"],"gamePlatform":["Web browser","Android"],"operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":["en","ja","es","it"],"author":{"@type":"Organization","name":"AdFreeApps"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
 </head>
 <body>
 <main>
-  <p class="lang"><a href="en/" hreflang="en" lang="en">English</a></p>
+  <p class="lang"><button type="button" onclick="setLang('en')" data-l="ja" lang="en">English</button><button type="button" onclick="setLang('ja')" data-l="en" lang="ja">日本語</button></p>
   <header>
-    <img src="icon.png" alt="WingShot のアイコン">
+    <img src="img/icon.png" alt="WingShot">
     <div>
       <h1>WingShot</h1>
-      <p class="lead">スマホを銃のように振って撃つ、ジャイロ操作のクレー射撃（スキート）。無料・広告なし。</p>
+      <p class="lead" data-l="ja" lang="ja">スマホを銃のように振って撃つ、クレー射撃（スキート・トラップ）。無料・広告なし。</p>
+      <p class="lead" data-l="en" lang="en">Skeet and trap you aim by swinging your phone, like a real gun. Free. No ads.</p>
     </div>
   </header>
 
-  <a class="dl" href="https://github.com/AdFreeApps/wingshot/releases/latest">Android 版をダウンロード（APK）</a>
-  <div class="small">Android 8.0 以上・64ビット（arm64）。横向きで遊びます。</div>
+  <div class="btns">
+    <a class="btn" href="web/"><span data-l="ja" lang="ja">ブラウザで遊ぶ</span><span data-l="en" lang="en">Play in your browser</span></a>
+    <a class="btn sub" href="app/"><span data-l="ja" lang="ja">Android アプリ版（APK）</span><span data-l="en" lang="en">Android app (APK)</span></a>
+  </div>
+  <p class="small" data-l="ja" lang="ja">iPhone でも Android でも、スマホのブラウザでそのまま遊べます。インストールは要りません。スマホを横にして構えてください。</p>
+  <p class="small" data-l="en" lang="en">Works in the phone browser on iPhone and Android. Nothing to install. Hold the phone sideways.</p>
 
-  <h2>画面</h2>
-  <div class="shots">
-    <figure><img src="shot1_aim.jpg" alt="プール（左のハウス）から出たクレーの軌道に照準を合わせているところ" loading="lazy"><figcaption>クレーの軌道を追って狙う。撃った後はリードとフォロースルーを表示</figcaption></figure>
-    <figure><img src="shot2_double.jpg" alt="ダブルスで2枚のクレーが交差して飛んでいるところ" loading="lazy"><figcaption>ダブルス。2枚の軌道が交差する</figcaption></figure>
-    <figure><img src="shot3_house.jpg" alt="マーク（右のハウス）から出るクレーの軌道と、下のスコア表" loading="lazy"><figcaption>射台ごとのスコア表（P＝プール、M＝マーク、D＝ダブルス）</figcaption></figure>
+  <div data-l="ja" lang="ja">
+    <h2>遊び方</h2>
+    <p>画面をなぞるのではなく、スマホを銃のように構えて、体ごと振ってクレーを追います。散弾が届くまでに時間がかかるので、当てるにはリード（先回り）が要ります。1射ごとに、リードとフォロースルーを表示します。</p>
+    <ol>
+      <li>「ブラウザで遊ぶ」を開いて、スマホを横にする</li>
+      <li>「はじめる」を押す（iPhone では「動きと向き」へのアクセスを許可）</li>
+      <li>種目を選んで、構えて撃つ</li>
+    </ol>
+  </div>
+  <div data-l="en" lang="en">
+    <h2>How to play</h2>
+    <p>You do not swipe the screen. You hold the phone like a gun and swing your body to follow the clay. The shot takes time to reach the target, so you must lead it. After each shot, the game shows your lead and your follow-through.</p>
+    <ol>
+      <li>Open "Play in your browser" and turn the phone sideways.</li>
+      <li>Tap "Start". On iPhone, allow access to motion and orientation.</li>
+      <li>Choose an event, aim and shoot.</li>
+    </ol>
   </div>
 
-  <h2>特徴</h2>
-  <ul>
-    <li><b>ジャイロ操作</b>：画面をなぞらず、体ごと振ってクレーを追います</li>
-    <li><b>銃の重さ</b>：銃の慣性を物理で再現。振り始めの重さと、振り抜いた後の流れ</li>
-    <li><b>本物の弾道</b>：散弾の到達時間を計算するので、当てるにはリードが要ります</li>
-    <li><b>クレーの飛び方</b>：空気抵抗と揚力を計算して飛ばします</li>
-    <li><b>種目</b>：国際ルール（ISSF）、ジャパンルール、遅いクレー（時速60km）で練習できるフィールド</li>
-    <li><b>1射ごとの振り返り</b>：リード、フォロースルー、撃った距離</li>
-  </ul>
+  <h2><span data-l="ja" lang="ja">スキート</span><span data-l="en" lang="en">Skeet</span></h2>
+  <div class="shots">
+    <figure><img src="img/shot1_aim.jpg" alt="Aiming at a clay / クレーを狙う" loading="lazy"><figcaption><span data-l="ja" lang="ja">クレーの軌道を追って狙う</span><span data-l="en" lang="en">Follow the clay and aim.</span></figcaption></figure>
+    <figure><img src="img/shot2_double.jpg" alt="Doubles / ダブルス" loading="lazy"><figcaption><span data-l="ja" lang="ja">ダブルス。2枚の軌道が交差する</span><span data-l="en" lang="en">Doubles. The two clays cross.</span></figcaption></figure>
+    <figure><img src="img/shot3_house.jpg" alt="Score table / スコア表" loading="lazy"><figcaption><span data-l="ja" lang="ja">射台ごとのスコア表</span><span data-l="en" lang="en">Score table for each station.</span></figcaption></figure>
+  </div>
+  <p data-l="ja" lang="ja">国際ルール（ISSF）、ジャパンルール、遅いクレー（時速60km）で練習できるフィールド。</p>
+  <p data-l="en" lang="en">International (ISSF), Japan (JCSA), and Field with slow 60 km/h targets for practice.</p>
 
-  <h2>入れ方</h2>
-  <ol>
-    <li>上のボタンから <code>WingShot-&lt;版&gt;.apk</code> を落とす</li>
-    <li>落としたファイルを開く</li>
-    <li>「提供元不明のアプリ」の確認が出たら、そのアプリ（ブラウザやファイル）に許可を出して戻る</li>
-    <li>「インストール」を押す</li>
-  </ol>
-  <p class="small">更新するときは、新しい APK を同じ手順で上書きで入れてください。スコアは消えません。</p>
+  <h2><span data-l="ja" lang="ja">トラップ</span><span data-l="en" lang="en">Trap</span></h2>
+  <div class="shots">
+    <figure><img src="img/trap1_rise.jpg" alt="A trap clay rising / トラップのクレー" loading="lazy"><figcaption><span data-l="ja" lang="ja">クレーが溝（トレンチ）から飛び出す</span><span data-l="en" lang="en">The clay leaves the trench and rises.</span></figcaption></figure>
+    <figure><img src="img/trap2_fire.jpg" alt="Shot feedback / 1射ごとの振り返り" loading="lazy"><figcaption><span data-l="ja" lang="ja">1射ごとにフォロースルー、リード、距離を表示。1枚に2発まで</span><span data-l="en" lang="en">After each shot: follow-through, lead and range. Two shots per target.</span></figcaption></figure>
+  </div>
+  <p data-l="ja" lang="ja">15台のマシンがある本物のトレンチ。国際ルール（ISSF）とジャパンルール。</p>
+  <p data-l="en" lang="en">A real trench with 15 machines. International (ISSF) and Japan (JCSA).</p>
 
-  <h2>プライバシー</h2>
-  <p>ジャイロと加速度のセンサーを狙いのために使います。値は端末の中で使うだけで、外へ送りません。アカウント登録、広告、位置情報、カメラ、マイク、連絡先は使いません。スコアは端末の中だけに保存します。</p>
-
-  <h2 lang="en">English</h2>
-  <div lang="en">
-    <p>WingShot is a skeet shooting simulator you aim by swinging your phone. You do not swipe; you swing your body and follow the clay, like with a real gun. Free, no ads, no account.</p>
+  <div data-l="ja" lang="ja">
+    <h2>特徴</h2>
     <ul>
-      <li>Gyro aiming, simulated gun weight, real shot flight time (you must lead the target)</li>
-      <li>Clay flight with drag and lift</li>
-      <li>International (ISSF), Japan rules, and Field (slow 60 km/h targets)</li>
-      <li>Sensor values stay on the device. Scores are stored on the device only.</li>
+      <li><b>ジャイロ操作</b>：振った分だけ銃口が動きます</li>
+      <li><b>銃の重さ</b>：銃の慣性を再現。振り始めの重さと、振り抜いた後の流れ</li>
+      <li><b>本物の弾道</b>：散弾の到達時間を計算するので、リードが要ります</li>
+      <li><b>クレーの飛び方</b>：空気抵抗と揚力を計算して飛ばします</li>
+      <li><b>言語</b>：日本語、英語、スペイン語、イタリア語（端末の言語に合わせます）</li>
     </ul>
-    <p><a href="https://github.com/AdFreeApps/wingshot/releases/latest">Download for Android (APK)</a> — Android 8.0+, arm64, landscape.</p>
-    <p><a href="en/">English page</a></p>
+    <h2>プライバシー</h2>
+    <p>ジャイロと加速度のセンサーを狙いのためだけに使います。値はスマホの中で使うだけで、外へ送りません。アカウント登録、広告、位置情報、カメラ、マイク、連絡先は使いません。スコアはスマホの中だけに保存します。</p>
+  </div>
+  <div data-l="en" lang="en">
+    <h2>Features</h2>
+    <ul>
+      <li><b>Gyro aiming:</b> the muzzle moves as far as you swing</li>
+      <li><b>Gun weight:</b> the gun's inertia is simulated, so the swing starts heavy and carries on</li>
+      <li><b>Real shot flight:</b> pellets take time to arrive, so you must lead the target</li>
+      <li><b>Real clay flight:</b> drag and lift are simulated</li>
+      <li><b>Languages:</b> English, Japanese, Spanish and Italian (follows your phone's language)</li>
+    </ul>
+    <h2>Privacy</h2>
+    <p>The game uses the gyroscope and the accelerometer only to aim. These values stay on your phone and are not sent anywhere. No account, no ads, no location, no camera, no microphone, no contacts. Scores are stored on your phone only.</p>
   </div>
 
   <footer>
-    <a href="https://github.com/AdFreeApps/wingshot">GitHub</a> ・ 不具合や要望は <a href="https://github.com/AdFreeApps/wingshot/issues">Issues</a> へ
+    WingShot · AdFreeApps · <a href="https://github.com/AdFreeApps/wingshot">GitHub</a> ·
+    <span data-l="ja" lang="ja">不具合や要望は <a href="https://github.com/AdFreeApps/wingshot/issues">Issues</a> へ</span><span data-l="en" lang="en">Bugs and ideas: <a href="https://github.com/AdFreeApps/wingshot/issues">Issues</a></span>
   </footer>
 </main>
 </body>
