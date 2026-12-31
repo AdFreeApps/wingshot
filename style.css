@@ -21,4 +21,8 @@ a { color: #0b62c4; }
 .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.15); display: block; }
 .shots figcaption { font-size: .9rem; color: #5a6570; margin-top: 6px; }
 /* Language: lang.js sets html[data-ui]. Without JS both show. */
-html[data-ui="ja"] [data-l="en"], html[data-ui="en"] [data-l="ja"] { display: none !important; }
+html[data-ui="ja"] [data-l]:not([data-l="ja"]), html[data-ui="en"] [data-l]:not([data-l="en"]),
+html[data-ui="es"] [data-l]:not([data-l="es"]), html[data-ui="it"] [data-l]:not([data-l="it"]) { display: none !important; }
+/* Language buttons: hide the one for the language on screen. */
+html[data-ui="ja"] [data-for="ja"], html[data-ui="en"] [data-for="en"], html[data-ui="es"] [data-for="es"], html[data-ui="it"] [data-for="it"] { display: none; }
+.lang button + button { margin-left: 6px; }
