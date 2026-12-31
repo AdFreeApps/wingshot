@@ -21,8 +21,20 @@ a { color: #0b62c4; }
 .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.15); display: block; }
 .shots figcaption { font-size: .9rem; color: #5a6570; margin-top: 6px; }
 /* Language: lang.js sets html[data-ui]. Without JS both show. */
-html[data-ui="ja"] [data-l]:not([data-l="ja"]), html[data-ui="en"] [data-l]:not([data-l="en"]),
-html[data-ui="es"] [data-l]:not([data-l="es"]), html[data-ui="it"] [data-l]:not([data-l="it"]) { display: none !important; }
+html[data-ui="ja"] [data-l]:not([data-l="ja"]),
+html[data-ui="en"] [data-l]:not([data-l="en"]),
+html[data-ui="es"] [data-l]:not([data-l="es"]),
+html[data-ui="it"] [data-l]:not([data-l="it"]),
+html[data-ui="fr"] [data-l]:not([data-l="fr"]),
+html[data-ui="de"] [data-l]:not([data-l="de"]),
+html[data-ui="pt"] [data-l]:not([data-l="pt"]),
+html[data-ui="ru"] [data-l]:not([data-l="ru"]),
+html[data-ui="tr"] [data-l]:not([data-l="tr"]),
+html[data-ui="zh"] [data-l]:not([data-l="zh"]),
+html[data-ui="ko"] [data-l]:not([data-l="ko"]),
+html[data-ui="ar"] [data-l]:not([data-l="ar"]) { display: none !important; }
 /* Language buttons: hide the one for the language on screen. */
-html[data-ui="ja"] [data-for="ja"], html[data-ui="en"] [data-for="en"], html[data-ui="es"] [data-for="es"], html[data-ui="it"] [data-for="it"] { display: none; }
-.lang button + button { margin-left: 6px; }
+html[data-ui="ja"] [data-for="ja"], html[data-ui="en"] [data-for="en"], html[data-ui="es"] [data-for="es"], html[data-ui="it"] [data-for="it"], html[data-ui="fr"] [data-for="fr"], html[data-ui="de"] [data-for="de"], html[data-ui="pt"] [data-for="pt"], html[data-ui="ru"] [data-for="ru"], html[data-ui="tr"] [data-for="tr"], html[data-ui="zh"] [data-for="zh"], html[data-ui="ko"] [data-for="ko"], html[data-ui="ar"] [data-for="ar"] { display: none; }
+.lang button + button { margin-inline-start: 6px; }
+.lang { line-height: 1.9; }
+[dir="rtl"] { text-align: right; }
